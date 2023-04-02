@@ -1,6 +1,6 @@
-2023-04-02
+## AS-IS (2023-04-02)
 
-| Directories        | File                    |
+| Directory          | File                    |
 |--------------------|-------------------------|
 | /                  | main.go                 |
 | /pkg               | handleSPA.go            |
@@ -28,7 +28,7 @@
 | /pkg/store         | userStore.go            |
 
 
-TO-BE
+## TO-BE
 
 | Directory       | File                 | Description                                             |
 |-----------------|----------------------|---------------------------------------------------------|
