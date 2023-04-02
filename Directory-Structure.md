@@ -30,23 +30,23 @@
 
 ## TO-BE
 
-| Directory       | File                 | Description                                             |
-|-----------------|----------------------|---------------------------------------------------------|
-| /server         | main.go              | init config/db/service, and start alerter & handler     |
-| /server/alerter | alerter.go           | use alertRuleService, queryService                      |
-| /server/config  | config.go            |                                                         |
-| /server/config  | config_test.go       |                                                         |
-| /server/handler | alert.go             | use alertService                                        |
-| /server/handler | auth.go              | use authService, methods:[login, logout, tokenRequired] |
-| /server/handler | config.go            |                                                         |
-| /server/handler | dashboard.go         | use dashboardService                                    |
-| /server/handler | datasources.go       | use datasourceService                                   |
-| /server/handler | handler.go           | list all routes and link handlers                       |
-| /server/handler | handleSPA.go         | handle SPA                                               |
-| /server/handler | lethe.go             | use queryService                                        |
-| /server/handler | prometheus.go        | use queryService                                        |
-| /server/service | alertRuleService.go  |                                                         |
-| /server/service | authService.go       |                                                         |
-| /server/service | dashboardService.go  |                                                         |
-| /server/service | datasourceService.go |                                                         |
-| /server/service | queryService.go      |                                                         |
+| Directory       | File                 | Description                                               |
+|-----------------|----------------------|-----------------------------------------------------------|
+| /server         | main.go              | load config, init db/service, and start alerter & handler |
+| /server/alerter | alerter.go           | use alertRuleService, queryService                        |
+| /server/config  | config.go            |                                                           |
+| /server/config  | config_test.go       |                                                           |
+| /server/handler | alert.go             | use alertService                                          |
+| /server/handler | auth.go              | use authService, methods:[login, logout, tokenRequired]   |
+| /server/handler | config.go            |                                                           |
+| /server/handler | dashboard.go         | use dashboardService                                      |
+| /server/handler | datasources.go       | use datasourceService                                     |
+| /server/handler | handler.go           | list all routes and link handlers                         |
+| /server/handler | handleSPA.go         | handle SPA                                                |
+| /server/handler | lethe.go             | use queryService                                          |
+| /server/handler | prometheus.go        | use queryService                                          |
+| /server/service | alertRuleService.go  |                                                           |
+| /server/service | authService.go       |                                                           |
+| /server/service | dashboardService.go  |                                                           |
+| /server/service | datasourceService.go |                                                           |
+| /server/service | queryService.go      |                                                           |
