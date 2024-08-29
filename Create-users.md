@@ -1,4 +1,4 @@
-This guide outlines the steps to create a new user and securely store their password hash in your application's configuration.
+This guide outlines the steps to create a new user and securely store their password hash in venti's configuration.
 
 ## 1. Generating a Password Hash
 
