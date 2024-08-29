@@ -29,7 +29,7 @@ users:
   isAdmin: false
 ```
 
-if you are using the [`venti-stack`](https://artifacthub.io/packages/helm/kuoss/venti-stack) chart, you can set it in `values.yaml` as follows.
+* if you are using the [`venti-stack`](https://artifacthub.io/packages/helm/kuoss/venti-stack) chart, you can set it in `values.yaml` as follows.
 ```yaml
 venti:
   config:
