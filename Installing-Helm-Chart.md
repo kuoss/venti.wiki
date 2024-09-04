@@ -77,7 +77,35 @@ $ helm upgrade --install --create-namespace -n venti-stack vs kuoss/venti-stack 
 
 This command installs or upgrades the `venti-stack` release in the `venti-stack` namespace, applying the settings from your `values.yaml` file.
 
-## 5. Access Venti in Your Browser
+## 5. Verify the Installation
+
+After installing the Helm chart, you can verify that the deployment is successful using the following commands:
+
+```console
+$ helm ls -n venti-stack
+NAME    NAMESPACE       REVISION        UPDATED                                 STATUS          CHART                   APP VERSION
+vs      venti-stack     4               2024-09-04 15:42:22.669683787 +0000 UTC deployed        venti-stack-0.2.2       v0.2.20   
+```
+```console
+$ kubectl -n venti-stack get pod -l app.kubernetes.io/instance=vs
+NAME                                     READY   STATUS    RESTARTS   AGE
+vs-alertmanager-0                        1/1     Running   0          30m
+vs-eventrouter-7968f8c444-pwgdw          1/1     Running   0          30m
+vs-fluent-bit-5669c                      1/1     Running   0          30m
+vs-kube-state-metrics-76c7688bbd-rlmj2   1/1     Running   0          30m
+vs-lethe-64754bfccf-p4cj6                2/2     Running   0          30m
+vs-node-exporter-x75pd                   1/1     Running   0          30m
+vs-prometheus-server-5d84d9c5ff-m76vt    2/2     Running   0          30m
+vs-venti-6448ff7769-9rcs7                1/1     Running   0          30m
+```
+```console
+$ kubectl -n venti-stack get ing -l app.kubernetes.io/instance=vs
+NAME                   CLASS   HOSTS                    ADDRESS       PORTS     AGE
+vs-prometheus-server   nginx   prometheus.example.com   12.34.56.78   80, 443   30m
+vs-venti               nginx   venti.example.com        12.34.56.78   80, 443   30m
+```
+
+## 6. Access Venti in Your Browser
 Once the installation is complete, you can access Venti by navigating to `https://venti.example.com` in your browser.
 
 - To log in as an administrator, use the credentials:
