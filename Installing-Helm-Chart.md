@@ -77,7 +77,7 @@ $ helm upgrade --install --create-namespace -n venti-stack vs kuoss/venti-stack 
 
 This command installs or upgrades the `venti-stack` release in the `venti-stack` namespace, applying the settings from your `values.yaml` file.
 
-## 5. Verify the Installation
+## 5. (Optional) Verify the Installation
 
 After installing the Helm chart, you can verify that the deployment is successful using the following commands:
 
