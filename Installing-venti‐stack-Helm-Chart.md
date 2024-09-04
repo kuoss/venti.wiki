@@ -1,5 +1,3 @@
-# Installing `venti-stack` Helm Chart
-
 Follow the steps below to install the `venti-stack` Helm chart, which includes Prometheus and Venti with custom configuration.
 
 
