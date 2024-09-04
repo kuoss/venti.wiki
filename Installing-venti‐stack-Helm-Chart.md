@@ -13,6 +13,9 @@ $ helm repo update
 
 ## 2. Create the `values.yaml` Configuration File
 
+> [!NOTE]  
+> Replace `example.com` with your own domain that can be accessed, and ensure that the `example-com-tls` secret contains the appropriate TLS certificates.
+
 Define the configuration for Prometheus and Venti in a `values.yaml` file. This example enables ingress for both services and configures user access for Venti.
 
 ```yaml
@@ -77,12 +80,11 @@ This command installs or upgrades the `venti-stack` release in the `venti-stack`
 ## 5. Access Venti in Your Browser
 Once the installation is complete, you can access Venti by navigating to `https://venti.example.com` in your browser.
 
-* To log in as an administrator, use the credentials:
-** Username: `admin`
-** Password: `admin`
-
-* Alternatively, log in as a regular user with:
-** Username: `testuser`
-** Password: `topsecret`
+- To log in as an administrator, use the credentials:
+  - Username: `admin`
+  - Password: `admin`
+- Alternatively, log in as a regular user with:
+  - Username: `testuser`
+  - Password: `topsecret`
 
 By following these steps, you'll have a fully operational `venti-stack` with Prometheus and Venti, ready for monitoring and management.
